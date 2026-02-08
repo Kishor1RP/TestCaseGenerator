@@ -1,0 +1,6 @@
+TestType,TestCaseID,Scenario,Steps,ExpectedResult
+Positive,TC001,Valid Login with Correct Credentials,1. Navigate to the login page. 2. Enter a valid username. 3. Enter a valid password. 4. Click the login button.,User should be redirected to the dashboard or home page.
+Negative,TC003,Login with Incorrect Password,1. Navigate to the login page. 2. Enter a valid username. 3. Enter an incorrect password. 4. Click the login button.,An error message should be displayed indicating that the password is incorrect.
+Negative,TC004,Login with Incorrect Username,1. Navigate to the login page. 2. Enter an incorrect username. 3. Enter a valid password. 4. Click the login button.,An error message should be displayed indicating that the username is incorrect.
+Negative,TC005,Login with Empty Username,1. Navigate to the login page. 2. Leave the username field empty. 3. Enter a valid password. 4. Click the login button.,An error message should be displayed indicating that the username cannot be empty.
+Negative,TC006,Login with Empty Password,1. Navigate to the login page. 2. Enter a valid username. 3. Leave the password field empty. 4. Click the login button.,An error message should be displayed indicating that the password cannot be empty.

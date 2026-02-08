@@ -1,0 +1,43 @@
+TestType,TestCaseID,Scenario,Steps,ExpectedResult
+Positive,TC1,Valid Credentials,"1. Enter valid username 'testuser'
+2. Enter valid password 'testpassword'
+3. Click on Login button",Login successful
+Positive,TC2,Valid Credentials with space,"1. Enter valid username ' test user '
+2. Enter valid password 'testpassword'
+3. Click on Login button",Login successful
+Positive,TC3,Valid Credentials with special characters,"1. Enter valid username 'test!user'
+2. Enter valid password 'testpassword'
+3. Click on Login button",Login successful
+Negative,TC4,Invalid Username,"1. Enter invalid username 'test'
+2. Enter valid password 'testpassword'
+3. Click on Login button",Error message 'Invalid username or password'
+Negative,TC5,Invalid Password,"1. Enter valid username 'testuser'
+2. Enter invalid password 'wrongpassword'
+3. Click on Login button",Error message 'Invalid username or password'
+Negative,TC6,Blank Username,"1. Enter blank username
+2. Enter valid password 'testpassword'
+3. Click on Login button",Error message 'Invalid username or password'
+Negative,TC7,Blank Password,"1. Enter valid username 'testuser'
+2. Enter blank password
+3. Click on Login button",Error message 'Invalid username or password'
+Negative,TC8,Username and Password not filled,"1. Enter blank username
+2. Enter blank password
+3. Click on Login button",Error message 'Please fill both username and password'
+Security,TC11,SQL Injection,"1. Enter username 'testuser' OR 1=1
+2. Enter password 'testpassword'
+3. Click on Login button",Error message 'Invalid username or password'
+Security,TC12,Cross-Site Scripting (XSS),"1. Enter username '<script>alert('test')</script>'
+2. Enter password 'testpassword'
+3. Click on Login button",Error message 'Invalid username or password'
+Security,TC13,Brute Force Attack,"1. Enter username 'testuser'
+2. Enter password 'wrongpassword'
+3. Click on Login button multiple times","Error message 'Too many attempts, please try again after some time'"
+Security,TC14,Username and Password length validation,"1. Enter username 'a' (less than 3 characters)
+2. Enter password 'a' (less than 8 characters)
+3. Click on Login button",Error message 'Username should be at least 3 characters and password should be at least 8 characters'
+,TC9,Username and Password with leading/trailing spaces,"1. Enter username ' testuser '
+2. Enter password ' testpassword '
+3. Click on Login button",Login successful
+,TC10,Username and Password with multiple spaces,"1. Enter username ' test user   '
+2. Enter password ' test password   '
+3. Click on Login button",Login successful

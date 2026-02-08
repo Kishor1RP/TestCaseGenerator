@@ -1,0 +1,10 @@
+TestType,TestCaseID,Scenario,Steps,ExpectedResult
+Positive,TC001,Valid Login with Correct Credentials,1. Navigate to the login page. 2. Enter a valid username. 3. Enter a valid password. 4. Click the login button.,User is successfully logged in and redirected to the dashboard.
+Positive,TC002,Login with Different Valid User,1. Navigate to the login page. 2. Enter a different valid username. 3. Enter the corresponding valid password. 4. Click the login button.,User is successfully logged in and redirected to the dashboard.
+Positive,TC003,Login with Uppercase Username,1. Navigate to the login page. 2. Enter a valid username in uppercase. 3. Enter a valid password. 4. Click the login button.,User is successfully logged in and redirected to the dashboard.
+Positive,TC004,Login with Mixed Case Username,1. Navigate to the login page. 2. Enter a valid username with mixed case. 3. Enter a valid password. 4. Click the login button.,User is successfully logged in and redirected to the dashboard.
+Negative,TC005,Invalid Password,1. Navigate to the login page. 2. Enter a valid username. 3. Enter an invalid password. 4. Click the login button.,An error message is displayed indicating incorrect password.
+Negative,TC006,Non-Existent Username,1. Navigate to the login page. 2. Enter a non-existent username. 3. Enter any password. 4. Click the login button.,An error message is displayed indicating the username does not exist.
+Negative,TC007,Empty Password,1. Navigate to the login page. 2. Enter a valid username. 3. Leave the password field empty. 4. Click the login button.,An error message is displayed indicating that the password cannot be empty.
+,TC009,Maximum Length Username,1. Navigate to the login page. 2. Enter a username with the maximum allowed length. 3. Enter a valid password. 4. Click the login button.,User is successfully logged in and redirected to the dashboard.
+,TC010,Empty Username,1. Navigate to the login page. 2. Leave the username field empty. 3. Enter a valid password. 4. Click the login button.,An error message is displayed indicating that the username cannot be empty.

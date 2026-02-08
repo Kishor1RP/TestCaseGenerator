@@ -1,0 +1,48 @@
+TestType,TestCaseID,Scenario,Steps,ExpectedResult
+Positive,TC_01,Valid Credentials,"1. Navigate to login page
+2. Enter valid username and password
+3. Click on login button",Login Success
+Positive,TC_02,Username and Password with Spaces,"1. Navigate to login page
+2. Enter username with space and valid password
+3. Click on login button",Login Success
+Positive,TC_03,Username and Password with Special Characters,"1. Navigate to login page
+2. Enter username and password with special characters
+3. Click on login button",Login Success
+Negative,TC_04,Invalid Username,"1. Navigate to login page
+2. Enter invalid username and valid password
+3. Click on login button",Invalid Credentials
+Negative,TC_05,Invalid Password,"1. Navigate to login page
+2. Enter valid username and invalid password
+3. Click on login button",Invalid Credentials
+Negative,TC_06,Empty Username,"1. Navigate to login page
+2. Enter empty username and valid password
+3. Click on login button",Invalid Credentials
+Negative,TC_07,Empty Password,"1. Navigate to login page
+2. Enter valid username and empty password
+3. Click on login button",Invalid Credentials
+Security,TC_11,SQL Injection Attack,"1. Navigate to login page
+2. Enter username with SQL injection attack and valid password
+3. Click on login button",Invalid Credentials
+Security,TC_12,Cross-Site Scripting (XSS) Attack,"1. Navigate to login page
+2. Enter username with XSS attack and valid password
+3. Click on login button",Invalid Credentials
+Security,TC_13,Remember Me Option,"1. Navigate to login page
+2. Enter valid username and password
+3. Select remember me option
+4. Click on login button",Login Success
+Security,TC_14,Forgot Password Feature,"1. Navigate to login page
+2. Click on forgot password link
+3. Enter valid username and click on submit button",Forgot Password Link
+Security,TC_15,Account Lockout Policy,"1. Navigate to login page
+2. Enter invalid username and password multiple times
+3. Verify account lockout policy",Account Locked
+,,,,
+,TestCaseID,Scenario,Steps,Expected Result
+,TC_08,Username and Password with Null Values,"1. Navigate to login page
+2. Enter username and password with null values
+3. Click on login button",Invalid Credentials
+,TC_09,Multiple Consecutive Login Attempts,"1. Navigate to login page
+2. Enter valid username and password and click on login button multiple times",Login Success
+,TC_10,Login with Different Browsers,"1. Navigate to login page using different browsers
+2. Enter valid username and password
+3. Click on login button",Login Success
